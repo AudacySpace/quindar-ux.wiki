@@ -36,7 +36,6 @@ This menu is used to set any telemetry data item. The telemetry data item is sel
 This menu can be viewed by clicking the settings button(cog icon) on the qwidget header.This menu has the following main elements.
 
   * Input field to select telemetry data item.
-  * Apply button: It is used to apply the selected data.This button applies the data only after data selection.On apply, the selected telemetry data item is displayed in the input field.
   * Select Vehicle dropdown
   * Save and Close buttons
 
