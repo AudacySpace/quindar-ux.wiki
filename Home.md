@@ -1,28 +1,50 @@
-# Welcome to Quindar
+## Overview
+Quindar includes two main components:
 
-Quindar is a real-time space mission operations application supported by Audacy (https://audacy.space). This project aims to create a modern, browser based, real time data visualization platform to monitor and operate complex engineering systems in a spaceflight mission operations setting. While other FOSS (Free Open Source Software) projects of this nature exist, this particular project is commercially backed by Audacy (http://audacy.space), who is fully committed to maintain it as free (no cost, open source) to the growing worldwide community of spacecraft operators of all sizes, now and in perpetuity.
+### Mega Proxy - Centralized server responsible for data transport, routing from all sources, plus de-duplication and data de/encryption.
+### Quindar UI - The main mission operations console to view and control the satellite. It contains widgets for visualizing data called Qwidgets
+**Quindar receives data from data sources which can either be a real spacecraft or a simulator.**
 
-The resulting mission operations software aims to achieve a modular front-end (allowing users to develop application specific widgets), and an REST API based backend (allowing users to drive displays from their specific data source). The user interface will be browser based, using the MEAN technology stack, incorporating rapid maintenance and upgradability while operating in a mission critical environment. 
+All components of Quindar are maintained in a public GitHub repository, under the organization name Quindar. The organization has a team for Audacy employees. To join:
 
-## Vision
-Quindar's vision is to make mission operation accessible to anyone who is pursuing space exploration. Every mission needs an operations solution but not every team can afford to access mission operations platforms.
+  * Create a GitHub account (unless you have one already)
+  * Ask an existing contributor for an invitation to the Audacy Space Organization
+  * Login to Github and join the Audacy team. 
 
-The rapidly falling cost of launching a satellite has resulted in near exponential growth in the number of spacecraft being deployed and operated. Most often, each spacecraft owner/operator conducts Mission Operations using specialized software developed in house. Mission Operations centers can range in size from something as modest as a single laptop connected to a backyard radio antenna, to multiple rooms housing dozens of consoles each equipped with as many as 10 displays and/or combined with very large projection systems at the front of the room. Due to its specialized nature, the software powering these displays is often developed in house by the user, and frequently does not have the benefits of a modern software design architecture, mainstream libraries, and graphical capabilities.
+### Architecture
+Quindar is built with the MEAN technology stack. There is lots of good introductory material on the learn.mean.io website. The entire stack uses Javascript for both server side and client side elements, 
 
-You can use Quindar for your own mission operations, deployed on your own metal, customized to suit your mission needs. Then give back and contribute to the development community on GitHub.
+MEAN is a framework for an easy starting point with MongoDB, Node.js, Express, and AngularJS based applications. It is designed to give you a quick and organized way to start developing MEAN based web apps with useful modules like Mongoose and Passport pre-bundled and configured. We mainly try to take care of the connection points between existing popular frameworks and solve common integration problems.
 
-## Demo Server
-Check out out our demo Quindar server at https://quindar.space.
+* MongoDB Go through [MongoDB Official Website](https://www.mongodb.com/) and proceed to its Great Manual, which should help you understand NoSQL and MongoDB better.
+* Express The best way to understand express is through its [Official Website](http://expressjs.com/), particularly The [Express Guide](http://expressjs.com/); you can also go through this StackOverflow thread for more resources.
+* AngularJS Angular’s Official Website is a great starting point. CodeSchool and google created a [great tutorial for beginners](https://www.pluralsight.com/codeschool), and the angular videos by [Egghead](https://egghead.io/).
+* Node.js Start by going through [Node.js Official Website](https://nodejs.org/en/) and the documentation page as well as this [StackOverflow thread](https://stackoverflow.com/questions/2353818/how-do-i-get-started-with-node-js), which should get you going with the Node.js platform in no time.
+* Quindar (Quindar UI and Mega Proxy) is deployed as a docker container on an AWS EC2 server.
 
-## How to Use Quindar
-Please check out the file [How_To_Use](https://github.com/quindar/quindar-ux/blob/develop/docs/How_To_Use.md) to learn about navigating around Quindar application.
 
-## Contributing
-We encourage you to contribute to Quindar! Please check out the file [CONTRIBUTING.md](https://github.com/quindar/quindar-ux/blob/develop/CONTRIBUTING.md) for guidelines about how to proceed.
+### Components of the Functional Block Diagram include - 
 
-## About Us
-Audacy was launched in 2015 by Stanford graduates, SpaceX veterans, and NASA award winners. Audacy delivers anytime and effortless space connectivity, advancing humanity to a new age of commerce, exploration and discovery. Connect online at https://audacy.space.
+**Quindar UI - All the below services/applications are dockerized**
+* Nginx Server
+* Netdata (System Health and Performance)
+* Filebeat(for sharing the logs with ELK on devops)
+* Quindar GUI application
+* Test Quindar GUI docker container(which is created on each commit, and deleted after the test cases pass)
 
-## License
-Quindar is released under the MIT License. For license (terms of use), please refer to the file [LICENSE](https://github.com/quindar/quindar-ux/blob/develop/LICENSE).
+**Mega Proxy - All the below services/applications are dockerized**
+* Nginx Server
+* Netdata (System Health and Status)
+* Filebeat(for sharing the logs with ELK on devops)
+* Mega Proxy application
+* Test Mega Proxy docker container(which is created on each commit, and deleted after the test cases pass)
+
+**Database Server - It resides on AWS and follows this architecture**
+
+**DevOps Server - Only ELK is dockerized in this server**
+* Nginx Server
+* Netdata (System Health and Status)
+* Webmin (System configuration tool)
+* Jenkins (CI/CD tool for automated deployment)
+* ELK (For centralized logs from Mega Proxy and Quindar UI applications)
 
