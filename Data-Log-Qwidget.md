@@ -28,7 +28,6 @@ This menu can be viewed by clicking the trash icon on the qwidget header.This me
 This menu can be viewed by clicking the settings button(cog icon) on the qwidget header.This menu is used to set any telemetry data item.The telemetry data item is selected from the data menu.This menu has the following main elements.
 
   * Input field to select telemetry data item.
-  * Apply button: It is used to apply the selected data.This button applies the data only when data is previously selected.On apply,the selected telemetry data item is displayed in the input field.
   * Save and Close buttons
 
 ### Data Selection
@@ -41,19 +40,15 @@ This menu can be viewed by clicking the settings button(cog icon) on the qwidget
 
 _Required_: This input field requires one input.
 
-The following two sections(Select Data and Apply Data) explains how to select the data from the data menu and apply in the qwidget settings.
+The following section(Select Data) explains how to select the data from the data menu.
 
 **Select Data**:
 
   1. Click on the input field below the select data label. This will open the data menu(left navigation menu) on the dashboard.
   2. Traverse through the data tree in the data menu(or search using the search bar) and select any input value.
 
-**Apply Data**:
-
-  1. After step 2 from Select Data section is completed, go back to the qwidget settings menu and click on the Apply button beside input field. This will set the selected value in the input field.
-
 ### Save
-This is used to save the data set in the input field. The telemetry data item from the data tree must be selected,applied and then saved.On successful save,the qwidget layout changes from settings menu to main view layout displaying the logs with each row appending every second.
+This is used to save the data set in the input field. The telemetry data item from the data tree must be selected, applied and then saved.On successful save, the qwidget layout changes from settings menu to main view layout displaying the logs with each row appending every second.
 
 ### Close
 This is used to close the settings menu and view the main layout.Any changes made before close are lost if not saved.
