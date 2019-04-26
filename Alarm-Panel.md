@@ -37,3 +37,18 @@ On opening/adding the qwidget, this view is displayed.This viewing window has th
 * Every acknowledgment with a new timestamp appears as a new row in the status board.
 * The status board display is same for all the users.
 * When a channel is in bound, the master alarm for that channel turns to green but the status board still shows its previous alerts in the table if any but as inactive(text of the row is changed to gray color).
+
+### Settings Menu
+This menu can be viewed by clicking the settings button(cog icon) on the qwidget header.This menu is used to show or hide the status board of the qwidget.This menu has the following main elements.
+
+* Status board Slide Toggle
+* Save and Close buttons
+
+**Status board Slide Toggle**
+The slide-toggle behaves similarly to a checkbox to toggle(enable/disable) the display of the status board.
+
+**Save**
+This is used to save the toggle status set in the slide toggle. On toggle off and successful save, the qwidget layout changes from settings menu to main view layout displaying the master alarm and subsystems and hiding the status board.On toggle on and successful save,the qwidget layout changes from settings menu to main view layout displaying the master alarm,subsystems and the status board.
+
+**Close**
+This is used to close the settings menu and view the main layout. Any changes made before close are lost if not saved.
