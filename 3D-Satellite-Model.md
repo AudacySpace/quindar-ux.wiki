@@ -54,7 +54,7 @@ This menu can be viewed by clicking the settings button(cog icon) on the qwidget
   * Show Parameters is used to view the selected parameters.On click on this option,a modal is opened showing the selected parameters.The user can view,drag and drop to change the order of the selected parameters.The changed order is effective only when saved using the save button in the modal.The selected parameter order if changed will not be saved if cancel button is clicked in the modal.
   * Save and Close buttons.
 
-**Attititude Selection**
+### Attitude Selection
 
 **Input Description**: The attitude quaternion coordinates are required as input for the execution of the 3D satellite model.Quaternions are mathematical operators that are used to rotate and stretch vectors.The quaternion coordinates are available from the data tree in data menu.
 
