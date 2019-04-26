@@ -77,6 +77,7 @@ The table header consists of column names/titles for the table.There are icons(t
 * The data row button displays a dropdown menu with the following options.
 
   **Option**: Select Telemetry Id
+
   **Description**:
     * This option is used to select the telemetry data item from the data tree of the data menu.
     *Clicking on the option will open the data menu (left navigation menu) on the dashboard. A telemetry data item can be selected by traversing through the data tree in the data menu (or search using the search bar).*
@@ -84,6 +85,7 @@ The table header consists of column names/titles for the table.There are icons(t
     *This option is a data operation.*
 
   **Option**: Apply Telemetry Id
+
   **Description**:
     *  This option is used to apply the selected telemetry data item in the row.
     * Data can be applied only after selection.
@@ -91,6 +93,7 @@ The table header consists of column names/titles for the table.There are icons(t
     * This option is a data operation.
 
   **Option**: Select Group
+
   **Description**:
     * This option is used to select a category of telemetry data from the data tree of the data menu.
     * Clicking on the option will open the data menu (left navigation menu) on the dashboard.A telemetry category can be selected by traversing through the data tree in the data menu (or search using the search bar).
@@ -98,6 +101,7 @@ The table header consists of column names/titles for the table.There are icons(t
     * This option is a data operation.
 
   **Option**: Apply Group
+
   **Description**:
     * This option is used to apply the selected telemetry category in the row. 
     * Data can be applied only after selection. 
@@ -105,21 +109,27 @@ The table header consists of column names/titles for the table.There are icons(t
     * This option is a data operation.
 
   **Option**: Add Row Above
+
   **Description**:This option is a row operation and is used to add a row above the selected row.
 
   **Option**: Add Row Below
+
   **Description**: This option is a row operation and is used to add a row below the selected row.
 
   **Option**: Move Row Up
+
   **Description**: This option is a row operation and is used to move the selected row(except the first row) above one level.
 
   **Option**: Move Row Down
+
   **Description**: This option is a row operation and is used to move the selected row(except the last row) below one level.
 
   **Option**: Delete Row
+
   **Description**:This option is a row operation and is used to delete a row. This option does not delete a row if it is the only row in the table.
 
   **Option**: Convert to header
+
   **Description**:
     * This option is a row operation and is used to convert a row to header panel(background color or the row:blue, color of the text in the row:white).
     * This header panel is an input field where the user can add the header title. By default the title is empty string. On focus, the input field is editable and on blur, the header is disabled for edit.
