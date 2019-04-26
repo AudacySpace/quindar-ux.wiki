@@ -84,28 +84,12 @@ The table header consists of column names/titles for the table.There are icons(t
     *The row button icon color turns to cyan blue color when select telemetry id option is selected until data is applied in the row.*
     *This option is a data operation.*
 
-  **Option**: Apply Telemetry Id
-
-  **Description**:
-    *  This option is used to apply the selected telemetry data item in the row.
-    * Data can be applied only after selection.
-    * On apply, the telemetry row is populated with the respective column values of the table.
-    * This option is a data operation.
-
   **Option**: Select Group
 
   **Description**:
     * This option is used to select a category of telemetry data from the data tree of the data menu.
     * Clicking on the option will open the data menu (left navigation menu) on the dashboard.A telemetry category can be selected by traversing through the data tree in the data menu (or search using the search bar).
     * The row button icon color is in cyan blue color when select group option is selected until data is applied.
-    * This option is a data operation.
-
-  **Option**: Apply Group
-
-  **Description**:
-    * This option is used to apply the selected telemetry category in the row. 
-    * Data can be applied only after selection. 
-    * On apply, the table is populated with all the telemetry data items in the category in each row.
     * This option is a data operation.
 
   **Option**: Add Row Above
