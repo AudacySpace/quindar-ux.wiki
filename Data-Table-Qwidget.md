@@ -17,46 +17,55 @@ On opening the qwidget, this view is displayed.This viewing window has the follo
 The table header consists of column names/titles for the table.There are icons(title is displayed on hover) for number type columns and text labels for the string type columns.Following are the columns(in order) displayed by default in the data table.
 
 **Column**: ID
+
 **Description**:
   * This column displays the telemetry data item id.
   * This is a string type column.
 
 **Column**: Name
+
 **Description**:
  * This column displays the telemetry data item name.
  * This is a string type column.
 
 **Column**: Alarm Low Value
+
 **Description**:
   * This column displays the alarm low value of the telemetry data item if available, otherwise displays 'N/A'.
   * This is a number type column.
 
 **Column**: Warn Low Value
+
 **Description**:
   * This column displays the warn low value of the telemetry data item if available, otherwise displays 'N/A'.
   * This is a number type column.
 
 **Column**: Value
+
 **Description**:
   * This column displays the value of the telemetry data item if available, otherwise displays 'N/A'.
   * This is a number type column.
 
 **Column**: Warn High Value
+
 **Description**:
   * This column displays the warn high value of the telemetry data item if available, otherwise displays 'N/A'.
   * This is a number type column.
 
 **Column**: Alarm High Value
+
 **Description**:
   * This column displays the alarm high value of the telemetry data item if available, otherwise displays 'N/A'.
   * This is a number type column.
 
 **Column**: Units
+
 **Description**:
   * This column displays the units of the telemetry data item value if available, otherwise displays 'N/A'.
   * This is a string type column.
 
 **Column**: Notes
+
 **Description**:
   * This column displays any additional description or notes related to the telemetry data item if available, otherwise displays 'N/A'.
   * This is a string type column.
