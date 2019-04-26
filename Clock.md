@@ -49,7 +49,9 @@ ut.
  4. Both step 2 and 3 are required to add the timer to the main layout table.
 
 **Add**
-This is used to add the selected clock or timer data to the qwidget. On successful addition, the qwidget layout changes from settings menu to main view layout displaying the newly added clock or timer.
+
+* This is used to add the selected clock or timer data to the qwidget. On successful addition, the qwidget layout changes from settings menu to main view layout displaying the newly added clock or timer.
 
 **Close**
-This is used to close the settings menu and view the main layout. Any changes made before close are lost if not added before.
+
+* This is used to close the settings menu and view the main layout. Any changes made before close are lost if not added before.
