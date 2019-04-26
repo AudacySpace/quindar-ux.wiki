@@ -26,10 +26,10 @@ Configuration menu icon - Hamburger icon
 * The third icon from the left is mega proxy informing the status of mega proxy.The mega proxy icon should remain green as long as the proxy application is running on the quindar server. 
 * The last icon is the database informing the status of database server where the telemetry is stored.The database icon should remain green as long as there is a response from the query call.
 * Color code for each icon at a give point of time can be one of the following.
-* Red (Hex color code: #FF0000)
-* Blue (Hex color code: #71A5BC)
-* Green (Hex color code: #12C700)
-* Grey (Hex color code: #CFCFD5)
+  * Red (Hex color code: #FF0000)
+  * Blue (Hex color code: #71A5BC)
+  * Green (Hex color code: #12C700)
+  * Grey (Hex color code: #CFCFD5)
 
 ### If query to the database fails or if database is down or if the connection to the database fails 
 * Satellite icon is grey.
