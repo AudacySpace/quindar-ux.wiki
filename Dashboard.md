@@ -1,9 +1,7 @@
-After successful login, the user is redirected to the dashboard.Before displaying the page, a dialog appears showing available missions to select.On selection, the dashboard page of the selected mission is opened.The Dashboard is populated with quindar widgets(qwidgets) as configured by the user and all the changes to the qwidgets are saved locally for a session. Configurations are associated with the logged in user(console operator) and the currently assigned role (e.g."Mission Director").
+After successful login, user is redirected to the dashboard page. On this page, a dialog box appears for the user to select a mission. When a mission is selected, the dashboard page is configured for that particular mission.
 
-Following are the main elements in the dashboard page.
-Header/Status Bar
-Qwidgets Layout
-Data Menu
-Configuration Menu
-User Settings
-User Administration 
+The main elements of the dashboard page are - 
+1. [Header](https://github.com/AudacySpace/quindar-ux/wiki/Header)
+2. [Qwidgets Grid]
+3. [Data Menu](https://github.com/AudacySpace/quindar-ux/wiki/Data-Menu)
+4. [Configuration Menu](https://github.com/AudacySpace/quindar-ux/wiki/Configuration-Menu)
