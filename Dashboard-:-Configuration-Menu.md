@@ -1,4 +1,4 @@
-This menu gives the ability to configure the dashboard as per the user by laying out different widgets. This menu can be toggled using the hamburger icon on the top right. 
+Configuration menu gives the ability to configure the dashboard as per the user by laying out different widgets. This menu can be toggled using the hamburger icon on the top right. 
 
 The following are the main elements in the configuration menu.
 
