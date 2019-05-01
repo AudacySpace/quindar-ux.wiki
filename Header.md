@@ -9,14 +9,14 @@ Header of the dashboard has the following elements.
 ## Mission Icon and Name
 * This element is the selected mission icon and mission name from the mission selection menu(available after login).
 * For larger screen sizes(starting from tablet screen size),both mission icon and mission name are displayed beside quindar logo.
-* For mobile screens, only the mission icon is displayed on the left of status icons.
+* For mobile screens, only the mission icon is displayed.
 
 ## Status Icons
-* These icons inform the user of the status of satellite, ground station's gateway proxy, mega proxy and database every second.They are displayed to the right of mission icon.
+* These icons inform user the status of satellite, ground station's gateway proxy, mega proxy and database every second. They are displayed to the right of mission icon.
 * The first icon from the left is satellite icon informing the status of satellite.The satellite icon should remain green as long as the latest telemetry data point in the database is less than 1 second old.
 * The second icon from the left is ground station’s source icon informing the status of gateway proxy.The ground station (source) icon, should remain green as long as the mega proxy application is receiving data from all defined data sources.
-* The third icon from the left is mega proxy informing the status of mega proxy.The mega proxy icon should remain green as long as the proxy application is running on the quindar server. 
-* The last icon is the database informing the status of database server where the telemetry is stored.The database icon should remain green as long as there is a response from the query call.
+* The third icon from the left is mega proxy informing the status of mega proxy.The mega proxy icon should remain green as long as the proxy application is running and storing health checks in database. 
+* The last icon is the database informing the status of database server where the telemetry is stored.The database icon should remain green as long as there is a response for a database query from Quindar UI.
 * Color code for each icon at a give point of time can be one of the following.
   * Red (Hex color code: #FF0000)
   * Blue (Hex color code: #71A5BC)
@@ -63,12 +63,11 @@ Header of the dashboard has the following elements.
 This clock represents the mission time. It displays real time clock in case of real time missions and displays the timestamp fetched from the telemetry data point every second, if it is a simulated mission. This element is a UTC timestamp displaying the days, hours, minutes, seconds of the mission timestamp. It is displayed to the right of status icons.
 
 ## User Name and Role
-* This is the logged in user's name and callsign(user role acronym).The default role for any user is Observer with a callsign 'VIP'.
-* The username and role are displayed on the right side of the mission time for larger screens.For tablet and mobile screens the username and role do not appear on the header, instead there are displayed in the configuration menu.
+* This is the logged in user's name and callsign(user role acronym). The default role for any user is Observer with a callsign 'VIP'.
+* The username and role are displayed on the right side of the mission time for larger screens. For tablet and mobile screens the username and role do not appear on the header, instead there are displayed in Configuration Menu.
 
 ## User Menu
-* This is a dropdown menu which is shown when username is clicked.
-* For larger screens, this menu has logout and settings options for any user.For tablet and mobile screens, only logout option is available in the configuration menu.
-* The logout button is used to logout of the session.On click on logout, the user is prompted to save the layout.The layout is saved on click on OK and then session is closed or on cancel on the prompt dialog box ,the layout is not saved and the session is closed.
-* On click on settings from the dropdown menu a dialog box is shown to switch roles.This dialog displays all the available roles for the user.The user can select any role from the available roles and click on Save to switch to new role.Single selection for roles is enabled using radio buttons.
-* User settings is not available for tablets and mobile screens as user is not allowed to change his role in these screens and the role is always observer(VIP) for these screens.
+* This is a dropdown menu which is displayed when username is clicked.
+* It has two menu items
+    * Logout - User can log out of the application using this button. Available in Configuration Menu for smaller screens
+    * User Settings - User can switch his/her current role by choosing from different allowed roles. For smaller screens, every user is VIP only, so this option is not available.
