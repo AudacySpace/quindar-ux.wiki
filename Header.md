@@ -1,12 +1,4 @@
-The Header of the dashboard has the following elements.
-
-Quindar Logo
-Mission Icon and Name
-Status  Icons
-Mission Time
-User Name and Role
-User Menu
-Configuration menu icon - Hamburger icon
+Header of the dashboard has the following elements.
 
 ## Quindar Logo
 * This logo is the left most element displayed on the dashboard header
