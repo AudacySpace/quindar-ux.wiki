@@ -20,6 +20,7 @@ Quindar is a dockerized application and the contains the following services/appl
 * Quindar MEAN stack application
 
 ## Quindar UI
-Quindar UI consists of following pages
-1. [Login Page](https://github.com/AudacySpace/quindar-ux/wiki/Login-Page)
-2. [Dashboard Page](https://github.com/AudacySpace/quindar-ux/wiki/Dashboard)
+Quindar UI consists of following components
+1. [Dashboard](https://github.com/AudacySpace/quindar-ux/wiki/Dashboard)
+2. [User Management](https://github.com/AudacySpace/quindar-ux/wiki/User-Management)
+3. [Qwidget Management](https://github.com/AudacySpace/quindar-ux/wiki/Qwidget-Management)
