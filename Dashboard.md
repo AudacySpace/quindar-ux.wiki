@@ -2,6 +2,6 @@ After successful login, user is redirected to the dashboard page. On this page, 
 
 The main elements of the dashboard page are - 
 1. [Header](https://github.com/AudacySpace/quindar-ux/wiki/Dashboard-:-Header)
-2. [Qwidgets Grid]
+2. [Qwidgets](https://github.com/AudacySpace/quindar-ux/wiki/Qwidget-Management)
 3. [Data Menu](https://github.com/AudacySpace/quindar-ux/wiki/Dashboard-:-Data-Menu)
 4. [Configuration Menu](https://github.com/AudacySpace/quindar-ux/wiki/Dashboard-:-Configuration-Menu)
