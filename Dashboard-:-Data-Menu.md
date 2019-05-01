@@ -1,4 +1,4 @@
-This menu contains the data source (satellites) and related telemetry data to be plotted in the widgets. This menu can be toggled using the ‘Quindar’ brand name on the top left. The following are the main elements in the data menu.
+Data menu contains the data source (satellites) and related telemetry data to be plotted in the widgets. This menu can be toggled using the ‘Quindar’ brand name on the top left. The following are the main elements in the data menu.
 
 * Search bar
     * It is used to search the data tree for a telemetry data id. 
