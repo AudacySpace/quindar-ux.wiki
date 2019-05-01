@@ -1,4 +1,0 @@
-** User Login
-In this page of [Quindar](https://quindar.space) application, the user is asked to enter credentials to login to the application. Google Sign In has been integrated for the Login page. The user has to login using google account.The background image of the sign in page keeps changing for every login. Our application uses [Passport](http://www.passportjs.org/) for Google authentication.
-
-
