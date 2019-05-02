@@ -1,4 +1,4 @@
-Quindar's dashboard can be populated with qwidgets using Configuration Menu. All the qwidgets are draggable and movable in the dashboard.
+Quindar's dashboard can be populated with qwidgets using Configuration Menu. All the qwidgets are draggable and movable in the dashboard. Data displayed in the Qwidgets are color coded and more information can be found here in [Data States](https://github.com/AudacySpace/quindar-ux/wiki/Data-States) guide.
 
 A Qwidget template contains the following elements:
 * Widget header
